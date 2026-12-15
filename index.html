@@ -1736,6 +1736,21 @@ window.addEventListener('DOMContentLoaded', async () => {
   }
 });
 </script>
+<script>
+  // url tab opening e.g., "#stickers"
+  window.addEventListener("DOMContentLoaded", () => {
+    const hash = window.location.hash; 
+    if (hash) {
+      const targetTab = document.getElementById("tab-" + hash.substring(1));
+      if (targetTab) {
+        targetTab.click();
+        setTimeout(() => {
+          document.querySelector(hash)?.scrollIntoView({ behavior: "smooth" });
+        }, 50);
+      }
+    }
+  });
+</script>
 
 </body>
 </html>
