@@ -35,5 +35,8 @@ RandomTyms website does not use cookies or tracking.
 7. Children's Privacy
 Both apps are suitable for all ages (3+). We do not knowingly collect data from children.
 
-8. Changes
+8. Quiz Generator (CSV Input)
+The quiz generator takes a CSV file provided by the user and processes it locally in the browser using client-side JavaScript to generate quizzes. The CSV data is not uploaded to or stored on any server, and no external AI service is used to process the file.
+
+9. Changes
 We may update this policy. The latest version will always be at https://randomtyms.github.io/RandomTyms-Privacy
